@@ -41,7 +41,7 @@ The simulator implements an 8-register, 32-bit word-aligned RISC architecture:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/AsadIslam111/CPU-Execution-Visualization.git
+git clone https://github.com/Shaon-64/CPU-Execution-Visualization.git
 cd CPU-Execution-Visualization
 ```
 
